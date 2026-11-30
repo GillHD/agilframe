@@ -1,9 +1,9 @@
 {
-  "core": "b3767be6616fb7a3ce8fbdb41d6ca5b201d3e873",
-  "websdk": "a0790ac9bda67bf709c24156ebcc6896d7918bf5",
-  "mobile": "66b6234dc62f8c9942d1963512824fad6e7f0d1f",
-  "nodes": "b25ae6f98d8815d4563d52e1a73aa2f5b6f50748",
-  "edge": "b73499e73d3fa19ba8711f4478ad4797cb8ad444",
-  "deploy": "789088d6419816206e2e21665e2a7c9d56999d30",
-  "examples": "6451aa092241a2898054e27408363becb9e3fe53"
+  "core": "cf6cb652576ebfa9e768310d0b00cacc9a0312e3",
+  "websdk": "8ce75c4340fa6983451f365271283c7de4912f9d",
+  "mobile": "b78cdbb0b851c5dc43ed9f270635cfd1e7b2b76a",
+  "nodes": "aeaaa721d993835a29d17815cfe22380390c7b55",
+  "edge": "dc027ac5a3f89e1721c06d4ff6cd4ec401a75c82",
+  "deploy": "70bbbbcf404c7926f03c291b350e7298d8919d6d",
+  "examples": "0ca3e9bd998e830725f91ff3f443af7cf0d79107"
 }
