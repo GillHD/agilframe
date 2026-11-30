@@ -2,7 +2,7 @@
 
 [Русский](repositories.md) · **English**
 
-The umbrella repository pins a compatible set of component versions. Core contains the server and the full integration workspace. You can build the Web SDK, mobile SDKs, and media node components from their own repositories. Edge also has a separate repository. Publishing media from Edge requires a running Core instance and a configured LiveKit Ingress. [Edge setup](https://github.com/GillHD/agilframe-edge/blob/main/README.en.md)
+The umbrella repository pins a compatible set of component versions. Core contains the server and the full integration workspace. You can build the Web SDK, mobile SDKs, and media node components from their own repositories. Edge also has a separate repository. Publishing media from Edge requires a running Core instance and a configured LiveKit Ingress. [Edge setup](https://github.com/GillHD/agilframe-edge/blob/main/docs/en/README.md)
 
 ## Update component versions
 

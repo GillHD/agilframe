@@ -1,6 +1,6 @@
 # Вклад в AgilFrame
 
-Русский · [English](CONTRIBUTING.en.md)
+Русский · [English](docs/en/CONTRIBUTING.md)
 
 Вносите изменение в репозиторий компонента. Используйте [общие правила Issues и pull requests](https://github.com/GillHD/agilframe-core/blob/main/CONTRIBUTING.md). Автор PR лично проверяет весь diff и отвечает за изменения, включая код, подготовленный с помощью ИИ.
 

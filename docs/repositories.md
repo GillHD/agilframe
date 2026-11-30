@@ -2,6 +2,8 @@
 
 Русский · [English](repositories.en.md)
 
+[Каталог примеров внедрения](https://github.com/GillHD/agilframe-examples/blob/main/docs/README.md)
+
 Корневой репозиторий фиксирует набор совместимых версий. Core содержит сервер и полный интеграционный workspace. Web SDK, мобильные SDK и ноды можно собирать из отдельных репозиториев. Edge для встраиваемых систем также доступен отдельно. Для публикации Edge нужны запущенный Core и настроенный LiveKit Ingress. [Настройка Edge](https://github.com/GillHD/agilframe-edge)
 
 ## Обновление комплекта
