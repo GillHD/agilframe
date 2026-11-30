@@ -2,8 +2,26 @@
 
 [Русский](../../CONTRIBUTING.md) · **English**
 
-Make changes in the repository that owns the component. Start from the latest `main` and name the branch for the work, such as `feature/room-invites`, `fix/token-expiry`, or `docs/deployment`. Pull request authors must review the entire diff and are responsible for all changes, including AI-assisted code. [Issue and pull request guidelines](https://github.com/GillHD/agilframe-core/blob/main/docs/en/CONTRIBUTING.md)
+Send changes to Core, WebSDK, and the other components to their respective repositories. This repository brings the components together and pins their versions for a coordinated release.
 
-Write commit subjects in the imperative mood, for example `Update the Core submodule`. For substantial changes, use the commit body to explain what changed, why, and how you verified it. In the pull request, summarize the change and list the checks you ran.
+## Bugs and suggestions
 
-For changes to this repository, check links, submodule revisions, and clone commands. When updating a component, include a link to its pull request, the old and new commit SHAs, and the compatibility checks you ran. [Update component versions](../repositories.en.md#update-component-versions)
+[Open a GitHub issue](https://github.com/GillHD/agilframe/issues/new/choose). Use a form or describe the problem in your own words. A short description is enough to start the conversation.
+
+If you can reproduce a bug, describe what you did, what you expected, and what happened. Add the version, browser, device, user role, or a screenshot if it helps. For a suggestion, tell us what you’re trying to do and what’s missing.
+
+Remove keys, tokens, personal data, and private call content from public reports. [Report vulnerabilities privately](SECURITY.md).
+
+## Code changes
+
+Start with a separate branch from the latest `main`. In your pull request (PR), explain why the change is needed, what changed, and how you tested it. Link a related issue if there is one. A draft PR is welcome while work is in progress.
+
+When updating a component, list the old and new versions and describe how you checked compatibility. The release and integration check must pass before merging into the protected `main` branch.
+
+Discuss changes to authorization, data formats, public APIs, or licensing with a maintainer first. Explain how existing installations are affected and how to roll back if needed. Before merging, address blocking feedback and wait for the relevant checks to finish.
+
+Commit under your GitHub identity and use a short subject that describes the change. Contribute material you have the right to share. See the [license](../../LICENSE) and [notices](../../NOTICE).
+
+## If you used AI
+
+If AI wrote a substantial part of the code, say in the PR where it helped and how you checked the result. Review all changes yourself before submitting, including tests and configuration. Check behavior, security, compatibility, and licenses. The PR author is responsible for the change.
